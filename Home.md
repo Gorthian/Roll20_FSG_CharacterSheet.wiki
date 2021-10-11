@@ -11,7 +11,7 @@ Da gerade ein wunderschönes neues System im Entstehen ist, hat Dustin das Donne
 
 ## Welches Ziel haben wir?
 
-Dustin und ich werden versuchen Stück für Stück einen Charakterbogen für **Freude schöner Götterfunke** zu entwickeln und allen begeisterten Rollenspielern auf Roll20 zur Verfügung zu stellen. An den einzelnen Entstehungsschritten möchten wir euch mit mehr oder weniger regelmäßigen Videos auf Dustins Youtube-Kanal teilhaben lassen.
+Dustin und ich werden versuchen Stück für Stück einen Charakterbogen für **Freude schöner Götterfunke** zu entwickeln und allen begeisterten Rollenspielern auf Roll20 zur Verfügung zu stellen. Die einzelnen Entstehungsschritten möchten wir euch dann mit mit einem oder mehreren Videos auf Dustins Youtube-Kanal vorstellen.
 Ob es dann _nur_ ein Customsheet, ein Communitybogen, oder am Ende sogar irgendwas _offizelles_ wird, steht noch in den Sternen.
 Wir lassen uns überraschen.
 

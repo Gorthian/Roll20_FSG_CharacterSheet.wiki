@@ -1,2 +1,1 @@
-Mit der Veröffentlichung der Videos warten wir noch auf das OK von Donnerhaus.
-Dann werde ich diese aber hier verlinken.
+* Teil 1/4 : [Planung, Tools und erste Schritte](https://youtu.be/0vcweec8vuQ)
